@@ -1,2 +1,4 @@
 # leetcode-dsa-problems
-Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+
+My TypeScript solutions to LeetCode problems. 
+For selected problems, I add notes on my approach, edge cases, and time and space complexity.
